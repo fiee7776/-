@@ -1,0 +1,36 @@
+﻿# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Installer logs
+pip-log.txt
+
+# PyCharm
+.idea/
+
+# VSCode
+.vscode/
+
+# Output and data
+output/
+data/
+*.npz
+
+# Env files
+.env
+.env.*
+
+# macOS
+.DS_Store
